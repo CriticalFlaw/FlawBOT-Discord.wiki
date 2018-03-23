@@ -29,17 +29,25 @@ For this guide, we'll be using **CentOS v7.4 x64** hosted on a [**DigitalOcean**
 
 **There's no auto-restart if the bot crashes, create a bash script with the following code. Transfer the script to the root of the bot folder.**
 
-`#!/bin/sh`
+`#!/bin/bash`
 
-`while :; do dotnet run -c Release; sleep 5s; done`
+`while true; do dotnet run -c Release; sleep 5; done`
 
-`exit 0`
 
 **Once the PuTTY session ends, all bot processes will end including the above script. To keep the session running, run the below code then hit Ctrl + A and Ctrl + D in immediate succession, you can then close PuTTY**
 
-`sudo apt-get install screen`
+`sudo yum install screen`
 
 `screen`
+
+**Other screen commands are as follows:**
+* `screen -r` - Reconnect to a running session
+* `screen -D -r` - reconnect to an existing session, or create a new one if none exists
+* `Hit Ctrl + A and C` - Create a new session inside of a running screen session
+* `Hit Ctrl + A and Ctrl + A` - Switch from one screen session to another
+* `Hit Ctrl + A and W` - List all open screen sessions
+
+
 
 ### References
 * [**Get started with .NET in 10 minutes**](https://www.microsoft.com/net/learn/get-started/linux/centos) by Microsoft
