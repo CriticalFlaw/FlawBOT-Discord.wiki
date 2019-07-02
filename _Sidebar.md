@@ -26,6 +26,7 @@
 
 ##### Notes
 * [RaspberryPi Deployment](https://github.com/CriticalFlaw/FlawBOT/wiki/Raspberry-Pi-Deployment)
+* [DigitalOcean Deployment](https://github.com/CriticalFlaw/FlawBOT/wiki/DigitalOcean-Deployment)
 
 ##### References 
 * [DSharpPlus](https://github.com/DSharpPlus/DSharpPlus/)
