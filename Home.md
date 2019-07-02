@@ -1,3 +1,5 @@
+## FlawBOT Documentation
+
 #### Modules
 * [Bot Module](https://github.com/CriticalFlaw/FlawBOT/wiki/Bot-Module)
 * [Games Module](https://github.com/CriticalFlaw/FlawBOT/wiki/Games-Module)
