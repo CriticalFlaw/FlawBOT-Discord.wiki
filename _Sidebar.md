@@ -1,5 +1,5 @@
 ##### FlawBOT Documentation
-* [Home Page](https://github.com/CriticalFlaw/flawhud/wiki)
+* [Home Page](https://github.com/CriticalFlaw/FlawBOT/wiki)
 
 ##### Modules
 * [Bot Module](https://github.com/CriticalFlaw/FlawBOT/wiki/Bot-Module)
