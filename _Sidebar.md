@@ -30,3 +30,4 @@
 
 ##### References 
 * [DSharpPlus](https://github.com/DSharpPlus/DSharpPlus/)
+* [Invite to Server](https://discordapp.com/oauth2/authorize?client_id=339833029013012483&scope=bot&permissions=66186303)
