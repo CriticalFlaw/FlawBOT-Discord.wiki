@@ -1,4 +1,4 @@
-##### [FlawBOT Documentation](https://github.com/CriticalFlaw/FlawBOT/wiki)
+##### [FlawBOT Documentation](https://github.com/CriticalFlaw/FlawBOT/wiki) ([v2.1](https://github.com/CriticalFlaw/FlawBOT/releases/tag/2.1))
 
 ##### Modules
 * [Bot Module](https://github.com/CriticalFlaw/FlawBOT/wiki/Bot-Module)
