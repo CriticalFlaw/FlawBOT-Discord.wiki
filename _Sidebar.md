@@ -1,4 +1,4 @@
-##### [FlawBOT Documentation](https://github.com/CriticalFlaw/FlawBOT/wiki) ([v2.1](https://github.com/CriticalFlaw/FlawBOT/releases/tag/2.1))
+##### [FlawBOT Documentation](https://github.com/CriticalFlaw/FlawBOT/wiki) ([v2.2](https://github.com/CriticalFlaw/FlawBOT/releases))
 
 ##### Modules
 * [Bot Module](https://github.com/CriticalFlaw/FlawBOT/wiki/Bot-Module)
@@ -27,7 +27,7 @@
 ##### Notes
 * [RaspberryPi Deployment](https://github.com/CriticalFlaw/FlawBOT/wiki/Raspberry-Pi-Deployment)
 * [DigitalOcean Deployment](https://github.com/CriticalFlaw/FlawBOT/wiki/DigitalOcean-Deployment)
-
+* [Appveyor Script](https://github.com/CriticalFlaw/FlawBOT/wiki/Appveyor-YAML)
 ##### References 
 * [DSharpPlus](https://github.com/DSharpPlus/DSharpPlus/)
 * [Invite to Server](https://discordapp.com/oauth2/authorize?client_id=339833029013012483&scope=bot&permissions=66186303)
