@@ -54,3 +54,17 @@
 
 </p>
 </details>
+
+<details><summary>username</summary>
+<p>
+
+* **Description**: Set FlawBOT's username
+* **Aliases**: setusername, name, setname, nickname
+* **Parameters**: New bot username
+
+```
+.sudo setname FlowBOT
+```
+
+</p>
+</details>
