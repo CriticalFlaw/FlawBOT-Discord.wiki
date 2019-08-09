@@ -1,6 +1,7 @@
 ##### [FlawBOT Documentation](https://github.com/CriticalFlaw/FlawBOT/wiki) ([v2.2](https://github.com/CriticalFlaw/FlawBOT/releases))
 
 ##### Modules
+* [Amiibo Module](https://github.com/CriticalFlaw/FlawBOT/wiki/Amiibo-Module)
 * [Bot Module](https://github.com/CriticalFlaw/FlawBOT/wiki/Bot-Module)
 * [Channel Module](https://github.com/CriticalFlaw/FlawBOT/wiki/Channel-Module)
 * [Dictionary Module](https://github.com/CriticalFlaw/FlawBOT/wiki/Dictionary-Module)
@@ -9,13 +10,14 @@
 * [Imgur Module](https://github.com/CriticalFlaw/FlawBOT/wiki/Imgur-Module)
 * [Math Module](https://github.com/CriticalFlaw/FlawBOT/wiki/Math-Module)
 * [Miscellaneous](https://github.com/CriticalFlaw/FlawBOT/wiki/Miscellaneous)
-* [Nintendo Module](https://github.com/CriticalFlaw/FlawBOT/wiki/Nintendo-Module)
+* [NASA Module](https://github.com/CriticalFlaw/FlawBOT/wiki/NASA-Module)
 * [Owner Module](https://github.com/CriticalFlaw/FlawBOT/wiki/Owner-Module)
 * [Pokemon Module](https://github.com/CriticalFlaw/FlawBOT/wiki/Pokemon-Module)
 * [Poll Module](https://github.com/CriticalFlaw/FlawBOT/wiki/Poll-Module)
 * [Roles Module](https://github.com/CriticalFlaw/FlawBOT/wiki/Roles-Module)
 * [Server Module](https://github.com/CriticalFlaw/FlawBOT/wiki/Server-Module)
 * [Simpsons Module](https://github.com/CriticalFlaw/FlawBOT/wiki/Simpsons-Module)
+* [Smash Bros. Module](https://github.com/CriticalFlaw/FlawBOT/wiki/Smash-Bros.-Module)
 * [Speedrun Module](https://github.com/CriticalFlaw/FlawBOT/wiki/Speedrun-Module)
 * [Steam Module](https://github.com/CriticalFlaw/FlawBOT/wiki/Steam-Module)
 * [Team Fortress Module](https://github.com/CriticalFlaw/FlawBOT/wiki/Team-Fortress-Module)
@@ -28,6 +30,7 @@
 * [RaspberryPi Deployment](https://github.com/CriticalFlaw/FlawBOT/wiki/Raspberry-Pi-Deployment)
 * [DigitalOcean Deployment](https://github.com/CriticalFlaw/FlawBOT/wiki/DigitalOcean-Deployment)
 * [Appveyor Script](https://github.com/CriticalFlaw/FlawBOT/wiki/Appveyor-YAML)
+
 ##### References 
 * [DSharpPlus](https://github.com/DSharpPlus/DSharpPlus/)
 * [Invite to Server](https://discordapp.com/oauth2/authorize?client_id=339833029013012483&scope=bot&permissions=66186303)
