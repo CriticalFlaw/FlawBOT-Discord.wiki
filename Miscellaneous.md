@@ -110,20 +110,6 @@
 </p>
 </details>
 
-<details><summary>tts</summary>
-<p>
-
-* **Description**: Sends a text-to-speech message
-* **Aliases**: None
-* **Parameters**: Text to convert to speech
-
-```
-.tts Hello. I'm Microsoft Mike.
-```
-
-</p>
-</details>
-
 <details><summary>ip</summary>
 <p>
 
@@ -133,6 +119,20 @@
 
 ```
 .ip 123.123.123.123
+```
+
+</p>
+</details>
+
+<details><summary>tts</summary>
+<p>
+
+* **Description**: Sends a text-to-speech message
+* **Aliases**: None
+* **Parameters**: Text to convert to speech
+
+```
+.tts Hello. I'm Microsoft Mike.
 ```
 
 </p>
