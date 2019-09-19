@@ -1,10 +1,12 @@
-##### [FlawBOT Documentation](https://github.com/CriticalFlaw/FlawBOT/wiki) ([v2.2](https://github.com/CriticalFlaw/FlawBOT/releases))
+##### [FlawBOT Documentation](https://github.com/CriticalFlaw/FlawBOT/wiki) ([v2.3](https://github.com/CriticalFlaw/FlawBOT/releases))
 
 ##### Modules
 * [Amiibo Module](https://github.com/CriticalFlaw/FlawBOT/wiki/Amiibo-Module)
 * [Bot Module](https://github.com/CriticalFlaw/FlawBOT/wiki/Bot-Module)
+* [Bot Module](https://github.com/CriticalFlaw/FlawBOT/wiki/Bot-Module)
 * [Channel Module](https://github.com/CriticalFlaw/FlawBOT/wiki/Channel-Module)
 * [Dictionary Module](https://github.com/CriticalFlaw/FlawBOT/wiki/Dictionary-Module)
+* [GoodReads Module](https://github.com/CriticalFlaw/FlawBOT/wiki/GoodReads-Module)
 * [Google Module](https://github.com/CriticalFlaw/FlawBOT/wiki/Google-Module)
 * [IMDB Module](https://github.com/CriticalFlaw/FlawBOT/wiki/IMDB-Module)
 * [Imgur Module](https://github.com/CriticalFlaw/FlawBOT/wiki/Imgur-Module)
