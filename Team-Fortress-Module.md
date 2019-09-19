@@ -54,16 +54,3 @@
 
 </p>
 </details>
-
-### TO-DO: Document the following commands:
-* currencies
-* price_history
-* item_prices
-* special_items
-* classifieds_all
-* classifieds_my
-* inventory_user
-* inventory_my
-* inventory_item
-* item
-* wiki
