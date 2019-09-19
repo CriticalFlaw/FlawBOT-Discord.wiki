@@ -123,3 +123,17 @@
 
 </p>
 </details>
+
+<details><summary>ip</summary>
+<p>
+
+* **Description**: Retrieve IP address geolocation information
+* **Aliases**: ipstack
+* **Parameters**: IP Address
+
+```
+.ip 123.123.123.123
+```
+
+</p>
+</details>
