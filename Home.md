@@ -15,6 +15,7 @@
 * [Owner Module](https://github.com/CriticalFlaw/FlawBOT/wiki/Owner-Module)
 * [Pokemon Module](https://github.com/CriticalFlaw/FlawBOT/wiki/Pokemon-Module)
 * [Poll Module](https://github.com/CriticalFlaw/FlawBOT/wiki/Poll-Module)
+* [Reddit Module](https://github.com/CriticalFlaw/FlawBOT/wiki/Reddit-Module)
 * [Roles Module](https://github.com/CriticalFlaw/FlawBOT/wiki/Roles-Module)
 * [Server Module](https://github.com/CriticalFlaw/FlawBOT/wiki/Server-Module)
 * [Simpsons Module](https://github.com/CriticalFlaw/FlawBOT/wiki/Simpsons-Module)
