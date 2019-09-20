@@ -1,5 +1,19 @@
 ## Group: TF2
 
+<details><summary>item</summary>
+<p>
+
+* **Description**: Retrieve an item from the latest TF2 item schema
+* **Aliases**: schema
+* **Parameters**: Item to find in the TF2 schema
+
+```
+.tf2 item natasha
+```
+
+</p>
+</details>
+
 <details><summary>map</summary>
 <p>
 
