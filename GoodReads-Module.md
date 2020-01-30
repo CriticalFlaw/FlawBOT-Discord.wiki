@@ -6,7 +6,7 @@
 * **Parameters**: Book title to find on GoodReads
 
 ```
-.book ender's game
+.book moby dick
 ```
 
 </p>
