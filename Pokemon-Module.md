@@ -2,7 +2,7 @@
 <p>
 
 * **Description**: Retrieve a Pokemon card
-* **Aliases**: poke
+* **Aliases**: poke, pk
 * **Parameters**: Name of the pokemon
 
 ```
