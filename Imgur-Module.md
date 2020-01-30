@@ -2,11 +2,11 @@
 <p>
 
 * **Description**: Retrieve an imager from Imgur
-* **Aliases**: None
+* **Aliases**: image
 * **Parameters**: Search query to pass to Imgur
 
 ```
-.imgur The Simpsons
+.imgur Cats
 ```
 
 </p>
