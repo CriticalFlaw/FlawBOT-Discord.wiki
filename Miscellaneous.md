@@ -2,7 +2,7 @@
 <p>
 
 * **Description**: Ask an 8-ball a question
-* **Aliases**: 8b, 8ball
+* **Aliases**: 8b, 8ball, ball
 * **Parameters**: Question to ask the 8-ball
 
 ```
@@ -72,7 +72,7 @@
 <p>
 
 * **Description**: Roll a six-sided die
-* **Aliases**: dice, roll, rolldice
+* **Aliases**: dice, roll, rolldice, die
 * **Parameters**: None
 
 ```
@@ -86,7 +86,7 @@
 <p>
 
 * **Description**: Retrieve a random dog photo
-* **Aliases**: dog
+* **Aliases**: dog, woof, bark
 * **Parameters**: None
 
 ```
@@ -114,25 +114,11 @@
 <p>
 
 * **Description**: Retrieve IP address geolocation information
-* **Aliases**: ipstack
+* **Aliases**: ipstack, track
 * **Parameters**: IP Address
 
 ```
 .ip 123.123.123.123
-```
-
-</p>
-</details>
-
-<details><summary>tts</summary>
-<p>
-
-* **Description**: Sends a text-to-speech message
-* **Aliases**: None
-* **Parameters**: Text to convert to speech
-
-```
-.tts Hello. I'm Microsoft Mike.
 ```
 
 </p>
