@@ -1,11 +1,39 @@
 ## Group: reddit
 
-<details><summary>post</summary>
+<details><summary>hot</summary>
 <p>
 
-* **Description**: Retrieve hottest, newest or toppest posts from a subreddit.
+* **Description**: Get hottest posts for a subreddit.
 * **Aliases**: None
-* **Parameters**: Post category (hot, new or top), name of the subreddit to search
+* **Parameters**: Name of the subreddit.
+
+```
+.reddit hot tf2
+```
+
+</p>
+</details>
+
+<details><summary>new</summary>
+<p>
+
+* **Description**: Get newest posts for a subreddit.
+* **Aliases**: None
+* **Parameters**: Name of the subreddit.
+
+
+```
+.reddit new tf2
+```
+
+</p>
+</details>
+<details><summary>top</summary>
+<p>
+
+* **Description**: Get top posts for a subreddit.
+* **Aliases**: None
+* **Parameters**: Name of the subreddit.
 
 ```
 .reddit top tf2
