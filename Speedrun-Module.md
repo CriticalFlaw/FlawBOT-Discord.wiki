@@ -1,8 +1,8 @@
 <details><summary>speedrun</summary>
 <p>
 
-* **Description**: Search Speedrun.com for a given game
-* **Aliases**: None
+* **Description**: Retrieve a game from Speedrun.com
+* **Aliases**: game, run
 * **Parameters**: Game to search on Speedrun.com
 
 ```
