@@ -1,4 +1,4 @@
-_The following was taken from the DSharpPlus documentation site, you can find the original article [here](https://dsharpplus.emzi0767.com/articles/hosting_rpi.html#method-2-install-net-core-20-runtime-manually)._
+_The following was taken from the DSharpPlus documentation site, you can find the original article [here](https://dsharpplus.emzi0767.com/articles/hosting_rpi.html#method-2-install-net-core-20-runtime-manually). TODO: Update the notes for .NET Core 3_ 
 
 **Installing .NET Core 2.0 Runtime on the Raspberry Pi**
 
