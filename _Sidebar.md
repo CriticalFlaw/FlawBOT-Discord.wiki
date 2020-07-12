@@ -6,7 +6,6 @@
 * [Channel Module](https://github.com/CriticalFlaw/FlawBOT/wiki/Channel-Module)
 * [Dictionary Module](https://github.com/CriticalFlaw/FlawBOT/wiki/Dictionary-Module)
 * [Emoji Module](https://github.com/CriticalFlaw/FlawBOT/wiki/Emoji-Module)
-* [GoodReads Module](https://github.com/CriticalFlaw/FlawBOT/wiki/GoodReads-Module)
 * [Google Module](https://github.com/CriticalFlaw/FlawBOT/wiki/Google-Module)
 * [Imgur Module](https://github.com/CriticalFlaw/FlawBOT/wiki/Imgur-Module)
 * [Math Module](https://github.com/CriticalFlaw/FlawBOT/wiki/Math-Module)
